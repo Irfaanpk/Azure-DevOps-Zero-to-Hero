@@ -1,26 +1,36 @@
 <div align="center">
 
-<img src="./assets/DevOps.png" alt="Azure DevOps Zero to Hero Banner">
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Azure%20DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white">
-<img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/Azure%20Pipelines-CI%2FCD-blue?style=for-the-badge&logo=azuredevops&logoColor=white">
-<img src="https://img.shields.io/badge/Azure%20Repos-Source%20Control-orange?style=for-the-badge&logo=azuredevops&logoColor=white">
-<img src="https://img.shields.io/badge/Azure%20Artifacts-Package%20Management-569A31?style=for-the-badge&logo=azuredevops&logoColor=white">
-
-<br>
-
-<img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge">
-
-</div>
-
-<div align="center">
+<img src="./assets/DevOps.png" alt="Azure DevOps Zero to Hero Banner" width="100%"/>
 
 # Azure DevOps — Zero to Hero
 
-### 🚀 From Azure DevOps fundamentals to advanced CI/CD, security, deployment automation, and enterprise DevOps — comprehensive explanations, hands-on labs, and real-world best practices.
+**Plan. Build. Secure. Deploy. Monitor.**
+
+A comprehensive, hands-on learning repository for mastering Microsoft Azure DevOps, from DevOps fundamentals to enterprise-grade CI/CD, infrastructure automation, DevSecOps, deployment strategies, and observability.
+
+<br/>
+
+![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Certification](https://img.shields.io/badge/Certification-AZ--400-0078D4?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules-06-0ea5e9?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-8b5cf6?style=for-the-badge)
+![Approach](https://img.shields.io/badge/Approach-Hands--on%20Labs-22c55e?style=for-the-badge)
+
+![Azure Boards](https://img.shields.io/badge/Azure-Boards-0078D4?style=flat-square)
+![Azure Repos](https://img.shields.io/badge/Azure-Repos-0078D4?style=flat-square)
+![Azure Pipelines](https://img.shields.io/badge/Azure-Pipelines-0078D4?style=flat-square)
+![Azure Artifacts](https://img.shields.io/badge/Azure-Artifacts-0078D4?style=flat-square)
+![Azure Test Plans](https://img.shields.io/badge/Azure-Test%20Plans-0078D4?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-Actions-181717?style=flat-square&logo=github)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-Security-569A31?style=flat-square)
+![IaC](https://img.shields.io/badge/Infrastructure%20as-Code-8b5cf6?style=flat-square)
+
+<br/>
+
+[Curriculum](#-table-of-contents) •
+[Module Overview](#-module-overview) •
+[Certification](#-certification-alignment) •
+[Resources](#-official-references)
 
 </div>
 
@@ -28,264 +38,455 @@
 
 ## 📖 About This Repository
 
-**Azure DevOps Zero to Hero** is a structured, project-based learning repository designed to take you from understanding the fundamentals of Azure DevOps to designing and implementing secure, scalable, automated, and production-ready DevOps solutions using Microsoft Azure.
+**Azure DevOps — Zero to Hero** is a structured, project-based learning repository designed to develop the skills required to implement secure, scalable, automated, and production-ready DevOps solutions using Microsoft Azure.
 
-This repository focuses specifically on **Azure DevOps and the AZ-400 certification objectives**, with practical coverage of Azure Boards, Azure Repos, Azure Pipelines, Azure Test Plans, Azure Artifacts, security, deployment strategies, infrastructure as code, monitoring, and GitHub integration.
+This repository focuses on Azure DevOps services, GitHub integration, CI/CD pipelines, infrastructure automation, security, deployment strategies, monitoring, and enterprise DevOps practices.
 
-Every section is organized into its own folder with a dedicated `README.md` covering in-depth explanations, architecture diagrams, Azure DevOps configurations, YAML examples, Azure Portal walkthroughs where applicable, CLI commands, hands-on labs, and real-world scenarios.
+Every module includes conceptual explanations, YAML examples, architecture diagrams, practical configurations, hands-on labs, and real-world scenarios.
 
-The content progresses logically — from Azure DevOps fundamentals and work tracking to source control, CI/CD pipelines, automated testing, package management, deployment strategies, security and compliance, infrastructure automation, monitoring, and enterprise-grade DevOps practices.
-
-By the end of this course, you will be able to:
-
-- ✅ Understand the Azure DevOps platform, its core services, organization structure, projects, and enterprise capabilities
-- ✅ Plan, track, and manage development work using **Azure Boards**, backlogs, sprints, queries, dashboards, and work-item traceability
-- ✅ Manage source code using **Azure Repos**, branching strategies, pull requests, branch policies, permissions, and repository security
-- ✅ Design and implement automated CI/CD workflows using **Azure Pipelines**
-- ✅ Build advanced **YAML pipelines** using stages, jobs, steps, tasks, variables, parameters, expressions, conditions, and templates
-- ✅ Configure Microsoft-hosted and self-hosted **Azure DevOps agents**, agent pools, environments, approvals, checks, and service connections
-- ✅ Implement automated testing, quality gates, test results, and code coverage using **Azure Test Plans** and Azure Pipelines
-- ✅ Manage application packages and dependencies using **Azure Artifacts**, feeds, views, and upstream sources
-- ✅ Implement secure authentication and authorization using **Microsoft Entra ID, managed identities, service principals, service connections, and workload identity federation**
-- ✅ Protect secrets and sensitive information using **Azure Key Vault, secret variables, variable groups, and secure files**
-- ✅ Implement secure DevOps practices using code scanning, dependency scanning, secret scanning, and **GitHub Advanced Security**
-- ✅ Implement modern deployment strategies including **rolling, blue-green, canary, ring, progressive exposure, feature flags, and deployment slots**
-- ✅ Automate Azure infrastructure deployments using **ARM templates, Bicep, Azure Automation, and Azure DevOps pipelines**
-- ✅ Integrate Azure DevOps with **GitHub, GitHub Actions, and GitHub Advanced Security**
-- ✅ Monitor applications, infrastructure, pipelines, and deployments using **Azure Monitor, Application Insights, and KQL**
-- ✅ Design enterprise-grade Azure DevOps architectures with reusable pipelines, governance, security, multi-environment deployments, and automation
-- ✅ Build real-world Azure DevOps projects that demonstrate practical CI/CD, DevSecOps, infrastructure automation, deployment, and monitoring
-- ✅ Prepare systematically for the **AZ-400: Designing and Implementing Microsoft DevOps Solutions** certification
+> [!NOTE]
+> This repository is designed for learners who already have foundational knowledge of Microsoft Azure, Git, Linux, networking, and cloud computing.
+>
+> The curriculum focuses on practical Azure DevOps implementations and Microsoft Certified: DevOps Engineer Expert (AZ-400) preparation.
 
 ---
 
-# 📚 Table of Contents
+## 📚 Table of Contents
 
-## 1. Azure DevOps Processes and Communications
-
-This section covers planning, tracking, traceability, DevOps metrics, documentation, feedback, and collaboration across Azure DevOps and GitHub.
-
-📂 **[Explore → Azure DevOps Processes and Communications](./1.%20Azure%20DevOps%20Processes%20and%20Communications/)**
-
-| # | Sub-Topic | Description |
-|---|-----------|-------------|
-| 1.1 | [Flow of Work](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.1%20Flow%20of%20Work/) | Understand how work flows from planning through development, testing, deployment, and operations. |
-| 1.2 | [GitHub Flow](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.2%20GitHub%20Flow/) | Understand GitHub Flow and how it supports continuous delivery. |
-| 1.3 | [Feedback Cycles and Notifications](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.3%20Feedback%20Cycles%20and%20Notifications/) | Implement feedback loops using notifications, issues, and development workflows. |
-| 1.4 | [Work Tracking](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.4%20Work%20Tracking/) | Track work using Azure Boards, GitHub Issues, GitHub Projects, and repositories. |
-| 1.5 | [Traceability](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.5%20Traceability/) | Connect requirements, work items, source code, bugs, builds, tests, releases, and deployments. |
-| 1.6 | [DevOps Metrics, Dashboards and Queries](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.6%20DevOps%20Metrics%20Dashboards%20and%20Queries/) | Measure cycle time, time to recovery, lead time, and appropriate metrics and queries for project planning, development, testing, security, delivery, and operations. |
-| 1.7 | [Documentation and Wikis](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.7%20Documentation%20and%20Wikis/) | Create project documentation using Azure DevOps Wiki, Markdown, and Mermaid. |
-| 1.8 | [Release Notes and API Documentation](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.8%20Release%20Notes%20and%20API%20Documentation/) | Create and maintain release notes and API documentation. |
-| 1.9 | [Automated Documentation](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.9%20Automated%20Documentation/) | Automate documentation generation from Git history and development activity. |
-| 1.10 | [Webhooks and DevOps Integrations](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.10%20Webhooks%20and%20DevOps%20Integrations/) | Integrate Azure DevOps and GitHub with external systems using webhooks and integrations. |
-| 1.11 | [Azure Boards and GitHub Integration](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.11%20Azure%20Boards%20and%20GitHub%20Integration/) | Connect Azure Boards with GitHub repositories and development workflows. |
-| 1.12 | [Microsoft Teams Integration](./1.%20Azure%20DevOps%20Processes%20and%20Communications/1.12%20Microsoft%20Teams%20Integration/) | Integrate Azure DevOps and GitHub notifications and collaboration with Microsoft Teams. |
+| # | Module | Key Services and Technologies |
+| :---: | :--- | :--- |
+| 01 | [Azure DevOps Processes and Communications](./1.%20Azure%20DevOps%20Processes%20and%20Communications/) | Azure Boards, GitHub Issues, GitHub Projects, Wiki, DevOps Metrics |
+| 02 | [Azure Repos and Source Control](./2.%20Azure%20Repos%20and%20Source%20Control/) | Azure Repos, Git, GitHub, Git LFS, Branch Policies |
+| 03 | [Azure Pipelines and Build & Release](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/) | Azure Pipelines, GitHub Actions, Azure Artifacts, Test Plans, YAML, AKS, Bicep |
+| 04 | [Azure DevOps Security and Compliance](./4.%20Azure%20DevOps%20Security%20and%20Compliance/) | Microsoft Entra ID, Key Vault, Defender for Cloud, GitHub Advanced Security, OIDC |
+| 05 | [Azure DevOps Instrumentation and Monitoring](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/) | Azure Monitor, Log Analytics, Application Insights, KQL |
+| 06 | [Azure DevOps Real-World Projects](./6.%20Azure%20DevOps%20Real-World%20Projects/) | CI/CD, DevSecOps, Containers, Kubernetes, IaC, Enterprise DevOps |
 
 ---
 
-## 2. Azure Repos and Source Control
+## 🌐 Module Overview
 
-This section covers Git-based source control, branching strategies, pull requests, repository management, permissions, large files, and advanced Git operations.
+### 01. Azure DevOps Processes and Communications
 
-📂 **[Explore → Azure Repos and Source Control](./2.%20Azure%20Repos%20and%20Source%20Control/)**
+🔧 **Services and Tools:** `Azure Boards` · `GitHub Issues` · `GitHub Projects` · `Azure DevOps Wiki` · `Microsoft Teams`
 
-| # | Sub-Topic | Description |
-|---|-----------|-------------|
-| 2.1 | [Azure Repos and Git Fundamentals](./2.%20Azure%20Repos%20and%20Source%20Control/2.1%20Azure%20Repos%20and%20Git%20Fundamentals/) | Understand Azure Repos, Git repositories, commits, branches, merges, and source-control workflows. |
-| 2.2 | [Branching Strategies](./2.%20Azure%20Repos%20and%20Source%20Control/2.2%20Branching%20Strategies/) | Compare and implement trunk-based, feature-branch, and release-branch strategies. |
-| 2.3 | [Pull Requests and Branch Policies](./2.%20Azure%20Repos%20and%20Source%20Control/2.3%20Pull%20Requests%20and%20Branch%20Policies/) | Configure pull requests, branch protection, reviewers, build validation, status checks, and merge restrictions. |
-| 2.4 | [Repository Management](./2.%20Azure%20Repos%20and%20Source%20Control/2.4%20Repository%20Management/) | Manage repositories, permissions, tags, and repository-level configuration. |
-| 2.5 | [Large Files with Git LFS and git-fat](./2.%20Azure%20Repos%20and%20Source%20Control/2.5%20Large%20Files%20with%20Git%20LFS%20and%20git-fat/) | Manage large files and binary content in Git repositories. |
-| 2.6 | [Repository Scaling and Optimization](./2.%20Azure%20Repos%20and%20Source%20Control/2.6%20Repository%20Scaling%20and%20Optimization/) | Optimize Git repositories for large-scale development using techniques such as Scalar. |
-| 2.7 | [Cross-Repository Sharing](./2.%20Azure%20Repos%20and%20Source%20Control/2.7%20Cross-Repository%20Sharing/) | Share and manage source code across multiple repositories. |
-| 2.8 | [Git Data Recovery](./2.%20Azure%20Repos%20and%20Source%20Control/2.8%20Git%20Data%20Recovery/) | Recover lost commits, branches, and other Git repository data. |
-| 2.9 | [Removing Sensitive Data from Git](./2.%20Azure%20Repos%20and%20Source%20Control/2.9%20Removing%20Sensitive%20Data%20from%20Git/) | Remove sensitive or unwanted information from source-control history. |
+- 1.1 Flow of Work
+- 1.2 GitHub Flow
+- 1.3 Feedback Cycles and Notifications
+- 1.4 Work Tracking
+- 1.5 Traceability
+- 1.6 DevOps Metrics, Dashboards and Queries
+- 1.7 Documentation and Wikis
+- 1.8 Release Notes and API Documentation
+- 1.9 Automated Documentation
+- 1.10 Webhooks and DevOps Integrations
+- 1.11 Azure Boards and GitHub Integration
+- 1.12 Microsoft Teams Integration
+
+### 02. Azure Repos and Source Control
+
+🔧 **Services and Tools:** `Azure Repos` · `Git` · `GitHub` · `Git LFS` · `git-fat` · `Scalar`
+
+- 2.1 Azure Repos and Git Fundamentals
+- 2.2 Branching Strategies
+- 2.3 Pull Requests and Branch Policies
+- 2.4 Repository Management
+- 2.5 Large Files with Git LFS and git-fat
+- 2.6 Repository Scaling and Optimization
+- 2.7 Cross-Repository Sharing
+- 2.8 Git Data Recovery
+- 2.9 Removing Sensitive Data from Git
+
+### 03. Azure Pipelines and Build & Release
+
+🔧 **Services and Tools:** `Azure Pipelines` · `GitHub Actions` · `Azure Artifacts` · `Azure Test Plans` · `Docker` · `Kubernetes` · `AKS` · `ARM Templates` · `Bicep` · `Azure Automation`
+
+- 3.1 Package Management
+- 3.2 Feeds, Views and Upstream Sources
+- 3.3 Package and Artifact Versioning
+- 3.4 Testing Strategy and Quality Gates
+- 3.5 Automated Testing
+- 3.6 Test Results and Code Coverage
+- 3.7 Azure Pipelines and GitHub Actions
+- 3.8 Agents and Runners
+- 3.9 Agent Pools and Runner Infrastructure
+- 3.10 GitHub and Azure Pipelines Integration
+- 3.11 Pipeline Triggers
+- 3.12 YAML Pipeline Structure
+- 3.13 Parallelism and Pipeline Dependencies
+- 3.14 Hybrid Pipelines and VM Templates
+- 3.15 Reusable Pipeline Components
+- 3.16 Variables, Parameters, Expressions and Variable Groups
+- 3.17 Environments, Approvals and Checks
+- 3.18 Deployment Strategies
+- 3.19 Feature Flags and A/B Testing
+- 3.20 Deployment Ordering and Dependencies
+- 3.21 Zero-Downtime Deployments
+- 3.22 Hotfix and Resilient Deployments
+- 3.23 Azure App Configuration Feature Management
+- 3.24 Container Deployments
+- 3.25 Kubernetes and AKS Deployment
+- 3.26 Binary and Script Deployments
+- 3.27 Database Deployment
+- 3.28 Configuration Management
+- 3.29 Infrastructure as Code
+- 3.30 ARM Templates and Bicep
+- 3.31 Desired State Configuration
+- 3.32 Azure Deployment Environments
+- 3.33 Pipeline Monitoring and Optimization
+- 3.34 Concurrency and Retention
+- 3.35 Classic to YAML Migration
+
+### 04. Azure DevOps Security and Compliance
+
+🔧 **Services and Tools:** `Microsoft Entra ID` · `Azure Key Vault` · `Managed Identities` · `Service Principals` · `Workload Identity Federation` · `Microsoft Defender for Cloud` · `GitHub Advanced Security` · `CodeQL` · `Dependabot`
+
+- 4.1 Identity, Authentication and Authorization
+- 4.2 Service Principals and Managed Identities
+- 4.3 GitHub Authentication
+- 4.4 Azure DevOps Authentication and Service Connections
+- 4.5 Permissions, Security Groups and Access Levels
+- 4.6 Projects and Teams
+- 4.7 Azure Key Vault and Secrets
+- 4.8 Pipeline Secret Management
+- 4.9 Workload Identity Federation and OIDC
+- 4.10 DevSecOps Security Scanning
+- 4.11 Microsoft Defender for Cloud DevOps Security
+- 4.12 GitHub Advanced Security
+- 4.13 CodeQL and Dependabot
+
+### 05. Azure DevOps Instrumentation and Monitoring
+
+🔧 **Services and Tools:** `Azure Monitor` · `Log Analytics` · `Application Insights` · `Container Insights` · `VM Insights` · `GitHub Insights` · `KQL`
+
+- 5.1 Azure Monitor
+- 5.2 Azure Monitor Logs
+- 5.3 Application Insights
+- 5.4 VM and Container Insights
+- 5.5 Storage and Network Monitoring
+- 5.6 GitHub Insights and Charts
+- 5.7 Azure Pipelines and GitHub Actions Monitoring
+- 5.8 Infrastructure Performance Metrics
+- 5.9 Application Performance and Telemetry
+- 5.10 Distributed Tracing
+- 5.11 KQL Fundamentals
+
+### 06. Azure DevOps Real-World Projects
+
+#### Project 01 — Azure Repos Source Control Project
+
+- Azure Repos configuration
+- Git repository management
+- Branching strategies
+- Pull requests and code reviews
+- Branch protection policies
+- Repository permissions and security
+
+#### Project 02 — Complete CI Pipeline
+
+- Application source code integration
+- Continuous integration pipeline
+- Automated application builds
+- Unit and integration testing
+- Test results and code coverage
+- Artifact generation and publishing
+
+#### Project 03 — Multi-Stage YAML CI/CD
+
+- YAML pipeline configuration
+- Build, test and deployment stages
+- Development, testing and production environments
+- Reusable YAML templates
+- Variables and variable groups
+- Environment approvals and checks
+
+#### Project 04 — DevSecOps Pipeline
+
+- Source code security scanning
+- Dependency vulnerability scanning
+- Secret scanning
+- Azure Key Vault integration
+- Security and quality gates
+- Automated security validation
+
+#### Project 05 — Container CI/CD
+
+- Application containerization using Docker
+- Automated Docker image builds
+- Container vulnerability scanning
+- Azure Container Registry integration
+- Docker image versioning
+- Automated container deployment
+
+#### Project 06 — AKS CI/CD Deployment
+
+- Azure Kubernetes Service
+- Azure Container Registry
+- Kubernetes deployment manifests
+- Azure Pipelines integration
+- Automated Kubernetes deployments
+- Deployment verification and rollback
+
+#### Project 07 — Infrastructure as Code Pipeline
+
+- Azure infrastructure automation
+- Bicep templates
+- Infrastructure source control
+- Automated infrastructure validation
+- Multi-environment infrastructure deployments
+- Azure Pipelines integration
+
+#### Project 08 — Progressive Deployment Project
+
+- Blue-green deployment
+- Canary deployment
+- Progressive exposure
+- Feature flags
+- Deployment validation
+- Automated rollback strategies
+
+#### Project 09 — Monitoring and Observability Project
+
+- Azure Monitor
+- Log Analytics Workspace
+- Application Insights
+- Application and infrastructure metrics
+- KQL queries
+- Monitoring dashboards and alerts
+
+#### Project 10 — Enterprise Azure DevOps Project
+
+- Enterprise source control strategy
+- Multi-stage CI/CD pipelines
+- Reusable pipeline templates
+- Infrastructure as Code
+- DevSecOps and security scanning
+- Workload identity federation
+- Multi-environment deployments
+- Monitoring and observability
+- Governance and compliance
+- End-to-end deployment automation
 
 ---
 
-## 3. Azure Pipelines and Build & Release
+## 🛠️ Azure DevOps Services and Technologies Covered
 
-This is the largest section because Build and Release Pipelines represents the largest portion of the AZ-400 exam.
-
-📂 **[Explore → Azure Pipelines and Build & Release](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/)**
-
-| # | Sub-Topic | Description |
-|---|-----------|-------------|
-| 3.1 | [Package Management](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.1%20Package%20Management/) | Manage application packages using Azure Artifacts and GitHub Packages. |
-| 3.2 | [Feeds, Views and Upstream Sources](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.2%20Feeds%20Views%20and%20Upstream%20Sources/) | Configure package feeds, views, and upstream sources. |
-| 3.3 | [Package and Artifact Versioning](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.3%20Package%20and%20Artifact%20Versioning/) | Apply SemVer, CalVer, and pipeline artifact versioning strategies. |
-| 3.4 | [Testing Strategy and Quality Gates](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.4%20Testing%20Strategy%20and%20Quality%20Gates/) | Design testing strategies and implement quality, security, and governance gates. |
-| 3.5 | [Automated Testing](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.5%20Automated%20Testing/) | Implement local, unit, integration, and load testing in pipelines, including test tasks, test agents, and test results. |
-| 3.6 | [Test Results and Code Coverage](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.6%20Test%20Results%20and%20Code%20Coverage/) | Publish and analyze test results and measure code coverage. |
-| 3.7 | [Azure Pipelines and GitHub Actions](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.7%20Azure%20Pipelines%20and%20GitHub%20Actions/) | Compare and implement CI/CD workflows using Azure Pipelines and GitHub Actions. |
-| 3.8 | [Agents and Runners](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.8%20Agents%20and%20Runners/) | Configure Microsoft-hosted, self-hosted, and GitHub-hosted execution infrastructure. |
-| 3.9 | [Agent Pools and Runner Infrastructure](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.9%20Agent%20Pools%20and%20Runner%20Infrastructure/) | Design agent pools and runner infrastructure based on cost, tools, connectivity, licensing, and maintenance. |
-| 3.10 | [GitHub and Azure Pipelines Integration](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.10%20GitHub%20and%20Azure%20Pipelines%20Integration/) | Integrate GitHub repositories with Azure Pipelines. |
-| 3.11 | [Pipeline Triggers](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.11%20Pipeline%20Triggers/) | Configure CI, pull-request, scheduled, and pipeline-completion triggers. |
-| 3.12 | [YAML Pipeline Structure](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.12%20YAML%20Pipeline%20Structure/) | Build YAML pipelines using stages, jobs, steps, tasks, and execution dependencies. |
-| 3.13 | [Parallelism and Pipeline Dependencies](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.13%20Parallelism%20and%20Pipeline%20Dependencies/) | Control execution order, dependencies, and parallel pipeline execution. |
-| 3.14 | [Hybrid Pipelines and VM Templates](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.14%20Hybrid%20Pipelines%20and%20VM%20Templates/) | Design complex hybrid pipelines, VM templates, and self-hosted runner or agent environments. |
-| 3.15 | [Reusable Pipeline Components](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.15%20Reusable%20Pipeline%20Components/) | Create reusable YAML templates and task groups. |
-| 3.16 | [Variables, Parameters, Expressions and Variable Groups](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.16%20Variables%20Parameters%20Expressions%20and%20Variable%20Groups/) | Use variables, parameters, expressions, conditions, and variable groups in reusable pipelines. |
-| 3.17 | [Environments, Approvals and Checks](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.17%20Environments%20Approvals%20and%20Checks/) | Protect deployment environments using approvals and automated checks. |
-| 3.18 | [Deployment Strategies](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.18%20Deployment%20Strategies/) | Implement blue-green, canary, ring, rolling, and progressive deployment strategies. |
-| 3.19 | [Feature Flags and A/B Testing](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.19%20Feature%20Flags%20and%20A-B%20Testing/) | Control feature exposure using feature flags and A/B testing. |
-| 3.20 | [Deployment Ordering and Dependencies](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.20%20Deployment%20Ordering%20and%20Dependencies/) | Manage deployment dependencies and component ordering. |
-| 3.21 | [Zero-Downtime Deployments](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.21%20Zero-Downtime%20Deployments/) | Minimize downtime using load balancing, rolling deployments, and deployment slots. |
-| 3.22 | [Hotfix and Resilient Deployments](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.22%20Hotfix%20and%20Resilient%20Deployments/) | Design emergency hotfix paths and resilient deployment workflows. |
-| 3.23 | [Azure App Configuration Feature Management](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.23%20Azure%20App%20Configuration%20Feature%20Management/) | Manage feature flags using Azure App Configuration Feature Manager. |
-| 3.24 | [Container Deployments](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.24%20Container%20Deployments/) | Build and deploy containerized applications through CI/CD pipelines. |
-| 3.25 | [Kubernetes and AKS Deployment](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.25%20Kubernetes%20and%20AKS%20Deployment/) | Deploy container workloads to Kubernetes and AKS using CI/CD pipelines. |
-| 3.26 | [Binary and Script Deployments](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.26%20Binary%20and%20Script%20Deployments/) | Deploy applications using binaries and scripts. |
-| 3.27 | [Database Deployment](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.27%20Database%20Deployment/) | Automate database changes as part of application deployments. |
-| 3.28 | [Configuration Management](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.28%20Configuration%20Management/) | Select and implement configuration-management technologies. |
-| 3.29 | [Infrastructure as Code](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.29%20Infrastructure%20as%20Code/) | Design IaC strategies covering source control, testing, and deployment automation. |
-| 3.30 | [ARM Templates and Bicep](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.30%20ARM%20Templates%20and%20Bicep/) | Deploy Azure infrastructure using ARM templates and Bicep. |
-| 3.31 | [Desired State Configuration](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.31%20Desired%20State%20Configuration/) | Implement desired-state configuration using Azure Automation State Configuration, ARM, Bicep, and Azure Machine Configuration. |
-| 3.32 | [Azure Deployment Environments](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.32%20Azure%20Deployment%20Environments/) | Implement Azure Deployment Environments for on-demand self-service development environments. |
-| 3.33 | [Pipeline Monitoring and Optimization](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.33%20Pipeline%20Monitoring%20and%20Optimization/) | Monitor pipeline health, failure rate, duration, flaky tests, performance, reliability, and cost. |
-| 3.34 | [Concurrency and Retention](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.34%20Concurrency%20and%20Retention/) | Optimize pipeline concurrency and manage artifact and dependency retention. |
-| 3.35 | [Classic to YAML Migration](./3.%20Azure%20Pipelines%20and%20Build%20%26%20Release/3.35%20Classic%20to%20YAML%20Migration/) | Migrate classic pipelines to YAML-based pipelines. |
+| Area | Services and Technologies |
+| :--- | :--- |
+| Project Management | Azure Boards |
+| Work Tracking | Azure Boards, GitHub Issues, GitHub Projects |
+| Source Control | Azure Repos, Git, GitHub |
+| Continuous Integration | Azure Pipelines, GitHub Actions |
+| Continuous Delivery | Azure Pipelines, GitHub Actions |
+| Pipeline Configuration | YAML, Classic Pipelines |
+| Pipeline Execution | Microsoft-Hosted Agents, Self-Hosted Agents, GitHub Runners |
+| Package Management | Azure Artifacts, GitHub Packages |
+| Testing | Azure Test Plans, Automated Testing |
+| Documentation | Azure DevOps Wiki, Markdown, Mermaid |
+| Collaboration | Microsoft Teams, Webhooks |
+| Identity Management | Microsoft Entra ID |
+| Application Identity | Service Principals, Managed Identities |
+| Passwordless Authentication | Workload Identity Federation, OIDC |
+| Secret Management | Azure Key Vault, Variable Groups, Secure Files |
+| DevSecOps | GitHub Advanced Security, CodeQL, Dependabot |
+| Cloud Security | Microsoft Defender for Cloud |
+| Containerization | Docker |
+| Container Registry | Azure Container Registry |
+| Container Orchestration | Kubernetes, Azure Kubernetes Service |
+| Application Deployment | Azure App Service, Azure Kubernetes Service |
+| Infrastructure as Code | ARM Templates, Bicep |
+| Configuration Management | Azure Automation, Azure Machine Configuration |
+| Development Environments | Azure Deployment Environments |
+| Feature Management | Azure App Configuration |
+| Infrastructure Monitoring | Azure Monitor |
+| Log Analysis | Log Analytics, KQL |
+| Application Monitoring | Application Insights |
+| Container Monitoring | Container Insights |
+| Virtual Machine Monitoring | VM Insights |
+| Deployment Governance | Environments, Approvals, Checks |
 
 ---
 
-## 4. Azure DevOps Security and Compliance
+## 🎓 Certification Alignment
 
-This section covers identity, authentication, authorization, secrets, workload identity, security scanning, and DevSecOps.
+<div align="center">
 
-📂 **[Explore → Azure DevOps Security and Compliance](./4.%20Azure%20DevOps%20Security%20and%20Compliance/)**
+![Certification](https://img.shields.io/badge/Microsoft%20Certified-DevOps%20Engineer%20Expert-0078D4?style=for-the-badge)
 
-| # | Sub-Topic | Description |
-|---|-----------|-------------|
-| 4.1 | [Identity, Authentication and Authorization](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.1%20Identity%20Authentication%20and%20Authorization/) | Understand authentication and authorization across Azure DevOps, GitHub, and Microsoft Entra ID. |
-| 4.2 | [Service Principals and Managed Identities](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.2%20Service%20Principals%20and%20Managed%20Identities/) | Use service principals and system-assigned or user-assigned managed identities. |
-| 4.3 | [GitHub Authentication](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.3%20GitHub%20Authentication/) | Understand GitHub Apps, GITHUB_TOKEN, and personal access tokens. |
-| 4.4 | [Azure DevOps Authentication and Service Connections](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.4%20Azure%20DevOps%20Authentication%20and%20Service%20Connections/) | Secure Azure DevOps authentication using PATs and service connections. |
-| 4.5 | [Permissions, Security Groups and Access Levels](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.5%20Permissions%20Security%20Groups%20and%20Access%20Levels/) | Manage GitHub and Azure DevOps permissions, security groups, stakeholder access, and collaborators. |
-| 4.6 | [Projects and Teams](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.6%20Projects%20and%20Teams/) | Organize users and access through Azure DevOps projects and teams. |
-| 4.7 | [Azure Key Vault and Secrets](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.7%20Azure%20Key%20Vault%20and%20Secrets/) | Secure secrets, keys, and certificates using Azure Key Vault. |
-| 4.8 | [Pipeline Secret Management](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.8%20Pipeline%20Secret%20Management/) | Manage secret variables, variable groups, secure files, and prevent secret leakage. |
-| 4.9 | [Workload Identity Federation and OIDC](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.9%20Workload%20Identity%20Federation%20and%20OIDC/) | Implement passwordless CI/CD authentication using workload identity federation and OIDC. |
-| 4.10 | [DevSecOps Security Scanning](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.10%20DevSecOps%20Security%20Scanning/) | Implement dependency, code, secret, license, and container security scanning. |
-| 4.11 | [Microsoft Defender for Cloud DevOps Security](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.11%20Microsoft%20Defender%20for%20Cloud%20DevOps%20Security/) | Configure Microsoft Defender for Cloud DevOps Security. |
-| 4.12 | [GitHub Advanced Security](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.12%20GitHub%20Advanced%20Security/) | Implement GitHub Advanced Security for GitHub and Azure DevOps and integrate GHAS with Microsoft Defender for Cloud. |
-| 4.13 | [CodeQL and Dependabot](./4.%20Azure%20DevOps%20Security%20and%20Compliance/4.13%20CodeQL%20and%20Dependabot/) | Automate container scanning, including CodeQL analysis in a container, and use Dependabot alerts for open-source component vulnerabilities. |
+![Exam](https://img.shields.io/badge/Exam-AZ--400-005A9E?style=for-the-badge)
 
----
+</div>
 
-## 5. Azure DevOps Instrumentation and Monitoring
+This repository is organized around the five major skill domains of the AZ-400: Designing and Implementing Microsoft DevOps Solutions exam.
 
-This section covers telemetry, application monitoring, infrastructure monitoring, distributed tracing, DevOps monitoring, alerts, and KQL.
+| Domain | Exam Domain | Repository Modules |
+| :---: | :--- | :--- |
+| 01 | Design and implement processes and communications | Module 01 |
+| 02 | Design and implement a source control strategy | Module 02 |
+| 03 | Design and implement build and release pipelines | Module 03 |
+| 04 | Develop a security and compliance plan | Module 04 |
+| 05 | Implement an instrumentation strategy | Module 05 |
 
-📂 **[Explore → Azure DevOps Instrumentation and Monitoring](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/)**
+Module 06 combines the concepts from all five domains into practical, real-world Azure DevOps projects.
 
-| # | Sub-Topic | Description |
-|---|-----------|-------------|
-| 5.1 | [Azure Monitor](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.1%20Azure%20Monitor/) | Monitor Azure resources, applications, and workloads and integrate monitoring with DevOps tools. |
-| 5.2 | [Azure Monitor Logs](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.2%20Azure%20Monitor%20Logs/) | Collect and analyze logs using Azure Monitor Logs. |
-| 5.3 | [Application Insights](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.3%20Application%20Insights/) | Monitor application performance and collect application telemetry. |
-| 5.4 | [VM and Container Insights](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.4%20VM%20and%20Container%20Insights/) | Monitor virtual machines and containerized workloads. |
-| 5.5 | [Storage and Network Monitoring](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.5%20Storage%20and%20Network%20Monitoring/) | Monitor Azure Storage and network performance using Azure Monitor. |
-| 5.6 | [GitHub Insights and Charts](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.6%20GitHub%20Insights%20and%20Charts/) | Analyze GitHub activity and development metrics using insights and charts. |
-| 5.7 | [Azure Pipelines and GitHub Actions Monitoring](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.7%20Azure%20Pipelines%20and%20GitHub%20Actions%20Monitoring/) | Monitor CI/CD workflows and configure alerts for GitHub Actions and Azure Pipelines. |
-| 5.8 | [Infrastructure Performance Metrics](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.8%20Infrastructure%20Performance%20Metrics/) | Analyze CPU, memory, disk, and network performance indicators. |
-| 5.9 | [Application Performance and Telemetry](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.9%20Application%20Performance%20and%20Telemetry/) | Analyze application performance and usage telemetry. |
-| 5.10 | [Distributed Tracing](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.10%20Distributed%20Tracing/) | Inspect distributed tracing using Azure Monitor Application Insights. |
-| 5.11 | [KQL Fundamentals](./5.%20Azure%20DevOps%20Instrumentation%20and%20Monitoring/5.11%20KQL%20Fundamentals/) | Use basic Kusto Query Language queries to analyze logs and telemetry. |
+**Official Exam Guide:** [Microsoft AZ-400 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400)
+
+> [!NOTE]
+> Passing AZ-400 is one of the requirements for earning the Microsoft Certified: DevOps Engineer Expert certification. Refer to the official certification page for the applicable prerequisite certification requirements.
 
 ---
 
-## 6. Azure DevOps Real-World Projects
+## 🧪 Learning Approach
 
-This section applies the concepts from the previous sections to complete Azure DevOps projects.
+| | |
+| :--- | :--- |
+| 📖 Concept explanations | 🔧 Azure DevOps configurations |
+| 🏗️ Architecture diagrams | 🧑‍🔬 Step-by-step hands-on labs |
+| 📝 YAML pipeline examples | ⚙️ Infrastructure as Code |
+| 🌍 Real-world DevOps scenarios | 🚀 Enterprise DevOps projects |
+| 🛡️ DevSecOps best practices | 🔐 Identity and secret management |
+| 🔄 Deployment automation | 📦 Package and artifact management |
+| 🐞 Troubleshooting exercises | 📊 Monitoring and observability |
+| 🔍 Security and quality gates | 🎯 Certification-oriented concepts |
 
-📂 **[Explore → Azure DevOps Real-World Projects](./6.%20Azure%20DevOps%20Real-World%20Projects/)**
+> [!IMPORTANT]
+> This repository focuses on practical Azure DevOps implementations rather than only theoretical certification preparation. Learners are encouraged to complete the hands-on labs and real-world projects.
 
-| # | Project | Description |
-|---|---------|-------------|
-| 6.1 | [Azure Repos Source Control Project](./6.%20Azure%20DevOps%20Real-World%20Projects/6.1%20Azure%20Repos%20Source%20Control%20Project/) | Implement branching, pull requests, policies, and repository security. |
-| 6.2 | [Complete CI Pipeline](./6.%20Azure%20DevOps%20Real-World%20Projects/6.2%20Complete%20CI%20Pipeline/) | Build a complete continuous integration pipeline with testing and artifacts. |
-| 6.3 | [Multi-Stage YAML CI/CD](./6.%20Azure%20DevOps%20Real-World%20Projects/6.3%20Multi-Stage%20YAML%20CI-CD/) | Build a reusable multi-stage YAML pipeline. |
-| 6.4 | [DevSecOps Pipeline](./6.%20Azure%20DevOps%20Real-World%20Projects/6.4%20DevSecOps%20Pipeline/) | Integrate security scanning, secrets, and quality gates. |
-| 6.5 | [Container CI/CD](./6.%20Azure%20DevOps%20Real-World%20Projects/6.5%20Container%20CI-CD/) | Build, scan, publish, and deploy a containerized application. |
-| 6.6 | [AKS CI/CD Deployment](./6.%20Azure%20DevOps%20Real-World%20Projects/6.6%20AKS%20CI-CD%20Deployment/) | Implement CI/CD deployment of a containerized application to AKS. |
-| 6.7 | [Infrastructure as Code Pipeline](./6.%20Azure%20DevOps%20Real-World%20Projects/6.7%20Infrastructure%20as%20Code%20Pipeline/) | Deploy Azure infrastructure using Bicep and Azure Pipelines. |
-| 6.8 | [Progressive Deployment Project](./6.%20Azure%20DevOps%20Real-World%20Projects/6.8%20Progressive%20Deployment%20Project/) | Implement blue-green, canary, or progressive deployment. |
-| 6.9 | [Monitoring and Observability Project](./6.%20Azure%20DevOps%20Real-World%20Projects/6.9%20Monitoring%20and%20Observability%20Project/) | Implement Azure Monitor, Application Insights, alerts, and KQL. |
-| 6.10 | [Enterprise Azure DevOps Project](./6.%20Azure%20DevOps%20Real-World%20Projects/6.10%20Enterprise%20Azure%20DevOps%20Project/) | Build an end-to-end enterprise DevOps solution combining CI/CD, security, IaC, deployment, and monitoring. |
+> [!WARNING]
+> Some Azure resources, including AKS, virtual machines, Azure Container Registry, Azure Monitor, and self-hosted agent infrastructure, may incur charges. Review Azure pricing and delete unnecessary resources after completing practical exercises.
 
 ---
 
-## 🛠️ Prerequisites
+## 👨‍💻 Prerequisites
 
-- Basic understanding of cloud computing concepts
-- Basic understanding of Microsoft Azure and Azure resources
-- Basic understanding of networking concepts such as VNet, Subnets, NSGs, and IP addressing
-- Familiarity with Linux commands and terminal usage
-- Basic understanding of virtual machines and SSH/RDP access
-- Basic Git and GitHub knowledge
-- Basic understanding of CI/CD concepts is helpful
-- Basic understanding of YAML and JSON is helpful for Azure Pipelines and infrastructure automation
-- An active Microsoft Azure account with permission to create and manage Azure resources
-- A GitHub account for repository access and GitHub integrations
+Learners should already have foundational knowledge of:
 
-Before diving in, make sure you have:
+| | | | |
+| :---: | :---: | :---: | :---: |
+| Cloud Computing | Microsoft Azure | Linux Administration | Computer Networking |
+| Azure Virtual Machines | Azure Virtual Networks | Azure Storage | Microsoft Entra ID |
+| Git | GitHub | CI/CD Fundamentals | YAML |
+| JSON | Docker Fundamentals | Azure CLI | Basic Scripting |
 
-| **Requirement** | **Details** |
-| ---------------- | ----------- |
+### Required Tools and Accounts
+
+| Requirement | Details |
+| :--- | :--- |
 | Azure Account | Azure account with an active subscription |
-| Azure DevOps | Access to Azure DevOps and permission to create or manage projects |
-| Azure DevOps Organization | An Azure DevOps organization for creating projects, repositories, pipelines, and other resources |
+| Azure DevOps Account | Access to Azure DevOps services |
+| Azure DevOps Organization | Organization for creating projects, repositories, and pipelines |
 | Azure Portal | Access to [Azure Portal](https://portal.azure.com/) |
-| Azure CLI | Installed and configured (`az login`) |
-| Azure DevOps CLI | Azure DevOps extension installed and configured when CLI-based labs require it |
-| Git | Installed for cloning and managing repositories |
-| GitHub Account | Required for GitHub integration, cloning, and contributing to the repository |
-| VS Code | Recommended for editing YAML, JSON, Bicep, Markdown, and configuration files |
-| Linux / Terminal | Comfortable with basic terminal commands |
-| YAML | Basic understanding recommended for Azure Pipelines |
-| Azure Resources | Permission to create resources required for hands-on CI/CD and deployment labs |
+| Git | Installed for source control and repository management |
+| GitHub Account | Required for GitHub integrations and GitHub Actions |
+| Azure CLI | Installed and configured using `az login` |
+| Azure DevOps CLI | Azure DevOps extension for CLI-based labs |
+| Visual Studio Code | Recommended for YAML, JSON, Bicep, and Markdown |
+| Linux / Terminal | Familiarity with basic terminal commands |
+| Azure Permissions | Permission to create and manage required Azure resources |
+
+> [!TIP]
+> AZ-104-level knowledge, Git fundamentals, Linux administration, and basic CI/CD concepts are recommended before starting this repository. Holding a certification is not mandatory for learning the course.
 
 ---
 
-# 🚦 Getting Started
+## 🚦 Getting Started
+
+### Step 1 — Clone the Repository
 
 ```bash
-# Clone this repository
 git clone https://github.com/Irfaanpk/Azure-DevOps-Zero-to-Hero.git
+```
 
-# Navigate into the project
-cd azure-devops-zero-to-hero
+### Step 2 — Navigate into the Repository
 
-# Start with the first section
+```bash
+cd Azure-DevOps-Zero-to-Hero
+```
+
+### Step 3 — Start with the First Module
+
+```bash
 cd "1. Azure DevOps Processes and Communications"
 ```
+
+### Step 4 — Follow the Learning Path
+
+Complete each module sequentially, practice the hands-on labs, and implement the real-world projects to strengthen your Azure DevOps skills.
+
+---
+
+## 📖 Official References
+
+| Resource | Documentation |
+| :--- | :--- |
+| Microsoft DevOps Engineer Expert | [Certification](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/) |
+| AZ-400 Exam Guide | [Official Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400) |
+| Azure DevOps | [Azure DevOps Documentation](https://learn.microsoft.com/en-us/azure/devops/) |
+| Azure Boards | [Azure Boards Documentation](https://learn.microsoft.com/en-us/azure/devops/boards/) |
+| Azure Repos | [Azure Repos Documentation](https://learn.microsoft.com/en-us/azure/devops/repos/) |
+| Azure Pipelines | [Azure Pipelines Documentation](https://learn.microsoft.com/en-us/azure/devops/pipelines/) |
+| Azure Artifacts | [Azure Artifacts Documentation](https://learn.microsoft.com/en-us/azure/devops/artifacts/) |
+| Azure Test Plans | [Azure Test Plans Documentation](https://learn.microsoft.com/en-us/azure/devops/test/) |
+| Azure Pipelines YAML | [YAML Schema Reference](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/) |
+| GitHub Actions | [GitHub Actions Documentation](https://docs.github.com/en/actions) |
+| GitHub Advanced Security | [GitHub Security Documentation](https://docs.github.com/en/code-security) |
+| Git | [Git Documentation](https://git-scm.com/doc) |
+| Microsoft Entra ID | [Microsoft Entra Documentation](https://learn.microsoft.com/en-us/entra/) |
+| Azure Key Vault | [Key Vault Documentation](https://learn.microsoft.com/en-us/azure/key-vault/) |
+| Microsoft Defender for Cloud | [Defender for Cloud Documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/) |
+| Azure Container Registry | [ACR Documentation](https://learn.microsoft.com/en-us/azure/container-registry/) |
+| Azure Kubernetes Service | [AKS Documentation](https://learn.microsoft.com/en-us/azure/aks/) |
+| Azure Bicep | [Bicep Documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/) |
+| Azure Automation | [Azure Automation Documentation](https://learn.microsoft.com/en-us/azure/automation/) |
+| Azure App Configuration | [App Configuration Documentation](https://learn.microsoft.com/en-us/azure/azure-app-configuration/) |
+| Azure Monitor | [Azure Monitor Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/) |
+| Application Insights | [Application Insights Documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview) |
+| Kusto Query Language | [KQL Documentation](https://learn.microsoft.com/en-us/kusto/query/) |
+| Azure Architecture Center | [Architecture Documentation](https://learn.microsoft.com/en-us/azure/architecture/) |
+| Microsoft Training | [Microsoft Learn](https://learn.microsoft.com/en-us/training/) |
+| Azure Pricing | [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) |
+
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are always welcome!
 
-If you have suggestions for improvements, new examples, better explanations, additional Azure DevOps scenarios, or find any issues, feel free to:
+If you would like to improve this repository, you can:
 
 - Open an issue
 - Submit a pull request
 - Improve existing documentation
-- Add useful Azure DevOps examples
-- Add YAML pipeline examples
+- Add Azure DevOps examples
+- Add reusable YAML pipeline templates
 - Add architecture diagrams
 - Add hands-on labs
-- Improve existing explanations
+- Add real-world DevOps projects
+- Improve security and deployment practices
+- Fix technical or documentation errors
 
-Please keep contributions beginner-friendly, technically accurate, practical, and consistent with the structure of this repository.
+Please keep all contributions beginner-friendly, technically accurate, practical, and consistent with the repository structure.
 
 ---
 
 <div align="center">
 
-**Happy Cloud Building! ☁️**
+### Plan. Build. Secure. Deploy. Monitor.
 
-*If this repo helped you, please consider giving it a ⭐*
+**Automate with Confidence. Deliver with Excellence.**
+
+![Azure](https://img.shields.io/badge/Azure-DevOps-0078D4?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Automation-005A9E?style=for-the-badge)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-Security-569A31?style=for-the-badge)
+![Certification](https://img.shields.io/badge/AZ--400-DevOps%20Engineer%20Expert-0078D4?style=for-the-badge)
+![Continuous Learning](https://img.shields.io/badge/Continuous-Learning-8b5cf6?style=for-the-badge)
+
+<br/>
+
+⭐ If you find this repository useful, consider giving it a star!
+
+[Back to Top](#azure-devops--zero-to-hero)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B70,50:0078D4,100:50E6FF&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
